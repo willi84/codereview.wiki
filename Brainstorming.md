@@ -1,3 +1,5 @@
+Ein Tool für einfachere Codereviews mit VS Code
+
 - lableling fertig/offen
 - standard-tasks zur automatisierung
 - intellisens mit verweis auf stelle
@@ -25,3 +27,4 @@
 - notification
 - api befragbar machen
 - codereview voten, code auf github bereitstellen, code-snipepts merken für später, vergleichen mit Patterns
+- caching

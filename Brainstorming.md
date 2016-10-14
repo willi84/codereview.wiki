@@ -28,3 +28,5 @@ Ein Tool für einfachere Codereviews mit VS Code
 - api befragbar machen
 - codereview voten, code auf github bereitstellen, code-snipepts merken für später, vergleichen mit Patterns
 - caching
+- History der Reviews
+- Zwischencodereview ermöglichen => beobachtende Nutzer werden über neue Commits informiert und können codereview als Tasking System hinterlegen

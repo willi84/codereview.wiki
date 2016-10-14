@@ -31,3 +31,4 @@ Ein Tool für einfachere Codereviews mit VS Code
 - History der Reviews
 - Zwischencodereview ermöglichen => beobachtende Nutzer werden über neue Commits informiert und können codereview als Tasking System hinterlegen
 - Aufteilen der Tasks
+- https://github.com/blog/2123-more-code-review-tools

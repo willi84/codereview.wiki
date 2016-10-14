@@ -30,3 +30,4 @@ Ein Tool für einfachere Codereviews mit VS Code
 - caching
 - History der Reviews
 - Zwischencodereview ermöglichen => beobachtende Nutzer werden über neue Commits informiert und können codereview als Tasking System hinterlegen
+- Aufteilen der Tasks

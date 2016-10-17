@@ -25,6 +25,7 @@ Ein Tool für einfachere Codereviews mit VS Code
 - anzeigen der abhängigkeiten
 - dinge über tags setzen wie bei todoist
 - notification
+- handling of screenshots, console.logs, anhänge => Berichtform
 - api befragbar machen
 - codereview voten, code auf github bereitstellen, code-snipepts merken für später, vergleichen mit Patterns
 - caching
